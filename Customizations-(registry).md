@@ -46,6 +46,8 @@ Most settings here don't have any description, since their name are self-explana
 
 * `Disable{0}Btn`: `{0}` is one of "Search", "Share", "Start", "Devices", "Settings" (without quotes). As the name suggests, hide the specified button.
 
+* `EnableTransparency`
+
 ## Non-toggles
 
 * `AccentColor`: Using `system` will use the system accent color, of course.
